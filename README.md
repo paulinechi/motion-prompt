@@ -7,3 +7,7 @@ A collection of prompts for motion design and generative audiovisual experiences
 - [ULTRABLUE](prompts/ultrablue.md) — A 60-second motion design showreel combining Swiss typography, procedural 3D generative art, and synthesized audio in a single executable HTML file.
 
 提示词按提供的内容保存，仅规范化 Markdown 转义和空白格式。
+
+## Studies
+
+- [Motion Study 01](motion-study-01/index.html) — A graphics-only, 60-second procedural reel in a single HTML file (Three.js + bloom + Web Audio). Rebuilt by hand from frames of the video made with the ULTRABLUE prompt; all typography and logos removed. Open it through a local server (`python3 -m http.server`) and click to play. Keys: Space play/pause, R restart, ←/→ step 1 s when paused, F fullscreen. Add `?t=30` to the URL to jump to a moment.
